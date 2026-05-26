@@ -1,0 +1,17 @@
+﻿{
+    "build_estimate":  4,
+    "complexity_flags":  [
+                             "Authentication Required",
+                             "Multi-user System"
+                         ],
+    "action_required":  "proceed",
+    "grade":  "C",
+    "phase":  "pre",
+    "timestamp":  "\/Date(1779799023873)\/",
+    "suitable":  true,
+    "reasons":  [
+                    "Has: Authentication Required",
+                    "Has: Multi-user System"
+                ],
+    "project_path":  "C:\\Users\\devpi\\.openclaw\\workspace\\overnight-factory\\2026-05-26"
+}
